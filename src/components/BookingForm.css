@@ -1,0 +1,91 @@
+/* Form styles for BookingForm */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+label {
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #495e57;
+}
+
+input,
+select,
+textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #f4ce14;
+  border-color: #f4ce14;
+}
+
+.error {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: 5px;
+}
+
+.success {
+  color: green;
+  text-align: center;
+  font-weight: bold;
+}
+
+button {
+  background-color: #495e57;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover:not(:disabled) {
+  background-color: #f4ce14;
+  color: #495e57;
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+fieldset {
+  border: none;
+  padding: 0;
+}
+
+legend {
+  font-size: 1.5rem;
+  color: #495e57;
+  margin-bottom: 20px;
+}
+
+/* Responsive: Stack on mobile, but already column-based */
+@media (min-width: 769px) {
+  .form-group {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  label {
+    flex: 0 0 150px;
+    margin-bottom: 0;
+  }
+
+  input,
+  select,
+  textarea {
+    flex: 1;
+  }
+}

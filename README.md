@@ -1,70 +1,55 @@
-# Getting Started with Create React App
+# Little Lemon Restaurant - Table Booking App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React-based web application for booking tables at Little Lemon Restaurant. This project demonstrates form handling, validation, accessibility, responsiveness, unit testing, and clean code structure.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- **Form Validation**: Required fields, email format, future dates, guest limits (1-6).
+- **Accessibility**: Semantic HTML, ARIA attributes, labels, error announcements.
+- **Responsiveness**: Mobile-first design with CSS media queries.
+- **Unit Tests**: Comprehensive tests with Jest and React Testing Library.
+- **Error Handling**: Meaningful messages for edge cases (e.g., invalid input, past dates).
+- **UX/UI**: Clean design using Little Lemon colors (green #495E57, yellow #F4CE14).
 
-### `npm start`
+## Setup Instructions
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+1. **Clone the Repository**:
+   git clone https://github.com/yourusername/little-lemon-booking.git
+   cd little-lemon-booking
+2. **Install Dependencies**:
+   npm install
+   text3. **Run the Development Server**:
+   npm start
+   textThe app will open at `http://localhost:3000`.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+3. **Run Tests**:
+   npm test
+   textThis runs Jest tests. Coverage: All validation, submit, and rendering cases.
 
-### `npm test`
+4. **Build for Production**:
+   npm run build
+   textBuilds to the `build/` folder.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Project Structure
 
-### `npm run build`
+- `src/components/BookingForm.jsx`: Main form component.
+- `src/components/BookingForm.test.jsx`: Unit tests.
+- `src/App.jsx`: App wrapper.
+- `src/App.css` & `src/components/BookingForm.css`: Styles.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Known Edge Cases Handled
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- Empty form submission → Shows all required errors.
+- Invalid email → Regex validation.
+- Past date → Blocks and errors.
+- Guests >6 or <1 → Limits input and errors.
+- Successful submit → Shows confirmation, resets form.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Git Commit History
 
-### `npm run eject`
+- Initial setup.
+- Form implementation and validation.
+- Tests and accessibility.
+- Responsiveness and docs.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Built with ❤️ for Meta Front-End Developer Course.
